@@ -1,0 +1,29 @@
+{
+  "manifest_version": 2,
+  "id": "org.orge-8.vc-knowledge",
+  "version": "0.2.1",
+  "name": "中V知识查询",
+  "description": "查询中V（中文歌声合成）词条摘要、分类列表与创作者作品清单（不含歌词与逐项署名），用本地索引解析别名与分类名；数据来源可配，支持主备站点回落",
+  "author": {
+    "name": "orge-8",
+    "url": "https://github.com/orge-8"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/orge-8/vc-knowledge"
+  },
+  "host_application": {
+    "min_version": "1.4.3",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.23.0",
+    "max_version": "2.30.99"
+  },
+  "dependencies": [],
+  "capabilities": [],
+  "i18n": {
+    "default_locale": "zh-CN"
+  },
+  "plugin_type": "tool"
+}
